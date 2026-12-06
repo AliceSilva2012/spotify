@@ -13,7 +13,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const albumsData = [
   { name: 'Chess', artist: 'Joyful', image: './img/chess.jpeg' },
   { name: 'Dont You Worry Bout A Thing', artist: 'Tori Kelly', image: './img/sing.jpeg' },
-  { name: 'Levitating (feat. DaBaby)', artist: 'Dua Lipa', image: './img/levitating.jpeg' },
+  { name: 'Levitating', artist: 'Dua Lipa', image: './img/levitating.jpeg' },
   { name: 'Dont Start Now', artist: 'Dua Lipa', image: './img/start.jpeg' },
   { name: 'Shake It Off', artist: 'Nick Kroll & Reese Witherspoon', image: './img/sing.jpeg' },
   { name: 'Deixa Acontecer', artist: 'Grupo Revelação', image: './img/acontecer.png' },

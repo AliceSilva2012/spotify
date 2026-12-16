@@ -62,12 +62,12 @@ flowchart LR
 ### 1. Tela Inicial, Carrossel Horizontal & Player nos Cards
 A página principal exibe **Músicas em alta** em carrossel horizontal e **Artistas populares**. Ao passar o mouse ou clicar em qualquer card, o botão verde do Spotify inicia a prévia de 30 segundos e alterna entre **Play** e **Pause**, retomando exatamente de onde parou.
 
-<img width="1440" height="900" alt="image" src="https://github.com/user-attachments/assets/87d2fc26-9a37-4ace-be34-213ca83f4af4" />
+<img width="1440" height="832" alt="image" src="https://github.com/user-attachments/assets/d4d8a0be-8d19-46d4-aa13-e873e17cc4d4" />
 
 ### 2. Músicas Curtidas & Biblioteca de Playlists
 Ao clicar no coração (`🤍` → `❤️`) em qualquer card local ou pesquisado, a faixa é salva instantaneamente na playlist **Músicas Curtidas**  na barra lateral esquerda (ou no contador rápido no celular), abrindo uma visão dedicada com banner e grade de faixas salvas.
 
-<img width="1440" height="900" alt="image" src="https://github.com/user-attachments/assets/b088f886-2b42-4936-a07a-f3bb653ad394" />
+<img width="1440" height="835" alt="image" src="https://github.com/user-attachments/assets/9c4d36d4-cd03-4f63-9cba-fd8f5281e7f7" />
 
 ### 3. Perfil Personalizável & Modo Visitante (Avatares em Emoji)
 No canto superior direito, o usuário pode abrir o modal **Personalizar Perfil** para alterar seu nome de exibição e escolher seu avatar em **emoji**, mantendo todas as preferências salvas no navegador mesmo após recarregar a página.

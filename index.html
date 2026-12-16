@@ -11,14 +11,12 @@
   <title>Spotify</title>
 </head>
 <body>
-
-  <!-- BARRA SUPERIOR (HEADER) -->
   <header class="top-nav">
     <div class="top-nav-left">
-      <div class="logo">
+      <div class="logo" id="logoBtn" style="cursor: pointer;" title="Voltar ao início">
         <i class="iconify" data-icon="fa-brands:spotify" style="font-size: 32px; color: #ffffff;"></i>
       </div>
-      <button class="icon-button home-btn" title="Início">
+      <button class="icon-button home-btn" id="homeBtn" title="Início">
         <i class="iconify" data-icon="ri:home-5-fill" style="font-size: 24px;"></i>
       </button>
       <div class="search-bar">
@@ -29,32 +27,46 @@
     </div>
 
     <div class="top-nav-right">
+      <button class="mobile-liked-btn" id="mobileLikedBtn" title="Músicas Curtidas">
+        ❤️ <span id="mobileLikedCount">0</span>
+      </button>
       <a href="#" class="nav-link">Premium</a>
       <a href="#" class="nav-link">Suporte</a>
       <a href="#" class="nav-link">Baixar</a>
       <span class="divider">|</span>
-      <a href="#" class="nav-link">Inscrever-se</a>
-      <button class="btn-login">Entrar</button>
+      <button class="profile-pill" id="openProfileBtn" title="Personalizar perfil">
+        <span class="profile-avatar" id="headerAvatar">🎧</span>
+        <span class="profile-name" id="headerName">Ouvinte</span>
+      </button>
     </div>
   </header>
-  <div class="container">
 
+  <div class="container">
     <aside class="sidebar">
       <div class="library-header">
         <div class="library-title">
           <i class="iconify" data-icon="fluent:library-24-filled" style="font-size: 24px;"></i>
           <span>Sua Biblioteca</span>
         </div>
-        <button class="icon-button add-btn" title="Criar playlist ou pasta">
+        <button class="icon-button add-btn" id="createPlaylistBtn" title="Criar nova playlist">
           <i class="iconify" data-icon="lucide:plus" style="font-size: 20px;"></i>
         </button>
       </div>
 
       <div class="sidebar-scroll">
-        <div class="nav-card">
+        <div class="playlist-item active-playlist" id="likedSongsItem">
+          <div class="playlist-cover liked-cover">❤️</div>
+          <div class="playlist-info">
+            <h4>Músicas Curtidas</h4>
+            <p>Playlist • <span id="likedCountText">0 músicas</span></p>
+          </div>
+        </div>
+        <div id="customPlaylistsList" class="custom-playlists-list"></div>
+
+        <div class="nav-card" id="promoPlaylistCard">
           <h5>Crie sua primeira playlist</h5>
           <p>É fácil, vamos te ajudar.</p>
-          <button class="btn-action">Criar playlist</button>
+          <button class="btn-action" id="cardCreatePlaylistBtn">Criar playlist</button>
         </div>
 
         <div class="nav-card">
@@ -79,36 +91,99 @@
         </button>
       </div>
     </aside>
+
     <main class="main-content">
-      
-      <section class="content-section">
+      <!-- OCULTO-->
+      <section class="content-section hidden" id="playlistViewSection">
+        <div class="playlist-banner">
+          <div class="playlist-banner-icon" id="playlistBannerIcon">❤️</div>
+          <div class="playlist-banner-details">
+            <span class="playlist-tag">PLAYLIST PÚBLICA</span>
+            <h1 id="playlistBannerTitle">Músicas Curtidas</h1>
+            <p id="playlistBannerOwner">🎧 Ouvinte • 0 músicas</p>
+          </div>
+        </div>
         <div class="section-header">
-          <h2>Músicas em alta</h2>
-          <a href="#" class="see-all">Mostrar tudo</a>
+          <h2>Faixas salvas</h2>
+          <button class="see-all-btn" id="backToHomeBtn">Voltar ao início</button>
         </div>
-        <div class="albums-grid">
-          <!-- Conteúdo js-->
-        </div>
+        <div class="playlist-tracks-grid" id="playlistTracksGrid"></div>
       </section>
 
-      <section class="content-section">
-        <div class="section-header">
-          <h2>Artistas populares</h2>
-          <a href="#" class="see-all">Mostrar tudo</a>
-        </div>
-        <div class="artists-grid">
-          <!-- Conteúdo js-->
-        </div>
-      </section>
+      <div id="homeSections">
+        <section class="content-section">
+          <div class="section-header">
+            <h2 id="albumsSectionTitle">Músicas em alta</h2>
+            <a href="#" class="see-all" id="resetSearchLink">Mostrar tudo</a>
+          </div>
+          <div class="albums-grid">
+            <!-- Conteúdo js -->
+          </div>
+        </section>
 
+        <section class="content-section">
+          <div class="section-header">
+            <h2>Artistas populares</h2>
+            <a href="#" class="see-all">Mostrar tudo</a>
+          </div>
+          <div class="artists-grid">
+            <!-- Conteúdo js -->
+          </div>
+        </section>
+      </div>
     </main>
   </div>
+
+  <div class="modal-overlay hidden" id="profileModal">
+    <div class="modal-box">
+      <div class="modal-header">
+        <h3>Personalizar Perfil</h3>
+        <button class="modal-close" id="closeProfileModal">&times;</button>
+      </div>
+      <div class="modal-body">
+        <label for="profileNameInput">Seu nome de exibição</label>
+        <input type="text" id="profileNameInput" maxlength="20" placeholder="Ex: Alice">
+
+        <label>Escolha seu avatar</label>
+        <div class="emoji-grid" id="emojiGrid">
+          <button type="button" class="emoji-option" data-emoji="🎧">🎧</button>
+          <button type="button" class="emoji-option" data-emoji="🎵">🎵</button>
+          <button type="button" class="emoji-option" data-emoji="🎸">🎸</button>
+          <button type="button" class="emoji-option" data-emoji="🎤">🎤</button>
+          <button type="button" class="emoji-option" data-emoji="🎹">🎹</button>
+          <button type="button" class="emoji-option" data-emoji="🔥">🔥</button>
+          <button type="button" class="emoji-option" data-emoji="✨">✨</button>
+          <button type="button" class="emoji-option" data-emoji="👾">👾</button>
+          <button type="button" class="emoji-option" data-emoji="🐱">🐱</button>
+          <button type="button" class="emoji-option" data-emoji="🦊">🦊</button>
+          <button type="button" class="emoji-option" data-emoji="🚀">🚀</button>
+          <button type="button" class="emoji-option" data-emoji="👑">👑</button>
+        </div>
+        <button class="btn-save-profile" id="saveProfileBtn">Salvar perfil</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-overlay hidden" id="createPlaylistModal">
+    <div class="modal-box">
+      <div class="modal-header">
+        <h3>Nova Playlist</h3>
+        <button class="modal-close" id="closePlaylistModal">&times;</button>
+      </div>
+      <div class="modal-body">
+        <label for="newPlaylistName">Nome da playlist</label>
+        <input type="text" id="newPlaylistName" maxlength="25" placeholder="Ex: Treino, Vibes, Favoritas...">
+        <button class="btn-save-profile" id="confirmCreatePlaylistBtn">Criar playlist</button>
+      </div>
+    </div>
+  </div>
+
   <footer class="footer-banner">
     <div class="banner-text">
-      <p class="banner-title">Pré-visualização do Spotify</p>
-      <p class="banner-subtitle">Inscreva-se para curtir música ilimitada e podcasts só com alguns anúncios. Não precisa de cartão de crédito.</p>
+      <p class="banner-title" id="nowPlayingTitle">Pré-visualização do Spotify</p>
+      <p class="banner-subtitle" id="nowPlayingSubtitle">Clique em qualquer música para ouvir uma prévia de 30 segundos ou salve suas favoritas.</p>
     </div>
-    <button class="btn-subscribe">Inscreva-se grátis</button>
+    <button class="btn-subscribe" id="openProfileFooterBtn">Personalizar perfil</button>
   </footer>
 
   <script src="scripts.js"></script>

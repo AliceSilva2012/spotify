@@ -73,7 +73,7 @@ Ao clicar no coração (`🤍` → `❤️`) em qualquer card local ou pesquisad
 No canto superior direito, o usuário pode abrir o modal **Personalizar Perfil** para alterar seu nome de exibição e escolher seu avatar em **emoji**, mantendo todas as preferências salvas no navegador mesmo após recarregar a página.
 
 > [!IMPORTANT]
-> **Demonstração (Vercel / GitHub Pages):** As músicas curtidas, playlists criadas e preferências de perfil são armazenadas localmente no navegador via `localStorage` (sem banco de dados em nuvem). Por isso, os itens salvos ficam disponíveis apenas no dispositivo e navegador atual.
+> **Demonstração (Vercel):** As músicas curtidas, playlists criadas e preferências de perfil são armazenadas localmente no navegador via `localStorage` (sem banco de dados em nuvem). Por isso, os itens salvos ficam disponíveis apenas no dispositivo e navegador atual.
 
 <img width="1440" height="429" alt="image" src="https://github.com/user-attachments/assets/eb7d0b50-4d70-4701-82b8-dced68913eeb" />
 

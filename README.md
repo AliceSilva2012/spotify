@@ -143,3 +143,12 @@ spotify/
 ├── scripts.js       # Lógica do player, busca na iTunes API, curtidas e perfil
 └── styles.css       # Estilização responsiva, tema escuro e animações
 ```
+
+---
+
+<div align="center">
+  <p>Desenvolvido por <b>Alice Silva Pereira</b> 🚀</p>
+  <p>Gostou? Dá uma estrela no repositório! (⭐️ quero pegar conquistas)<br>
+    <a href="https://github.com/AliceSilva2012?tab=repositories">Ou explore meus outros repositórios.</a>
+  </p>
+</div>

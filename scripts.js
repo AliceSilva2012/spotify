@@ -58,7 +58,7 @@ document.addEventListener('DOMContentLoaded', () => {
     { name: 'Tá Escrito', artist: 'Grupo Revelação', image: './img/escrito.png' },
     { name: 'Last Christmas', artist: 'Wham!', image: './img/lastchristmas.png' },
     { name: 'From the Start', artist: 'Good Kid', image: './img/start.png' },
-    { name: 'This Is What Falling in Love Feels Like', artist: 'JVKE, Kitssui Akira, DJarceo', image: './img/love.png' },
+    { name: 'This Is What Falling in Love Feels Like', artist: 'JVKE', image: './img/love.png' },
     { name: 'Never Gonna Give You Up', artist: 'Rick Astley', image: './img/never.png' },
     { name: 'Titanium (feat. Sia)', artist: 'David Guetta & Sia', image: './img/titanium.png' },
     { name: 'Hey Brother', artist: 'Avicii', image: './img/heybrother.png' }

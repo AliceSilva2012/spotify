@@ -50,7 +50,18 @@ document.addEventListener('DOMContentLoaded', () => {
     { name: 'Snowman', artist: 'Sia', image: './img/snowman.png' },
     { name: 'O Extraordinário', artist: 'Jotta A', image: './img/extraordinario.png' },
     { name: 'All I Want for Christmas Is You', artist: 'Mariah Carey', image: './img/christmas.png' },
-    { name: 'Jingle Bell Rock', artist: 'Bobby Helms', image: './img/jingle.png' }
+    { name: 'Jingle Bell Rock', artist: 'Bobby Helms', image: './img/jingle.png' },
+    { name: 'É Tudo Sobre Você', artist: 'MORADA', image: './img/etudosobrevoce.png' },
+    { name: 'Dusty Bibles', artist: 'Josiah Queen', image: './img/dustybibles.png' },
+    { name: 'Love Me Not (feat. Rex Orange County)', artist: 'Ravyn Lenae', image: './img/lovemenot.png' },
+    { name: 'Double Life', artist: 'Pharrell Williams', image: './img/doublelife.png' },
+    { name: 'Tá Escrito', artist: 'Grupo Revelação', image: './img/taescrito.png' },
+    { name: 'Last Christmas', artist: 'Wham!', image: './img/lastchristmas.png' },
+    { name: 'From the Start', artist: 'Good Kid', image: './img/fromthestart.png' },
+    { name: 'This Is What Falling in Love Feels Like', artist: 'JVKE, Kitssui Akira, DJarceo', image: './img/fallinginlove.png' },
+    { name: 'Never Gonna Give You Up', artist: 'Rick Astley', image: './img/nevergonna.png' },
+    { name: 'Titanium (feat. Sia)', artist: 'David Guetta', image: './img/titanium.png' },
+    { name: 'Hey Brother', artist: 'Avicii', image: './img/heybrother.png' }
   ];
 
   // ELEMENTOS DO DOM

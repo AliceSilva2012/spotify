@@ -147,8 +147,5 @@ spotify/
 ---
 
 <div align="center">
-  <p>Desenvolvido por <b>Alice Silva Pereira</b> 🚀</p>
-  <p>Gostou? Dá uma estrela no repositório! (⭐️ quero pegar conquistas)<br>
-    <a href="https://github.com/AliceSilva2012?tab=repositories">Ou explore meus outros repositórios.</a>
-  </p>
+  <p>Gostou? Deixa uma estrela no repositório! ⭐️</p>
 </div>

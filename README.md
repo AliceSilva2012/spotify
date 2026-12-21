@@ -36,10 +36,10 @@ A aplicação recria a experiência visual e funcional do player oficial do Spot
 
 ## 🏗️ Arquitetura
 
-Por ser uma aplicação estática hospedada no **GitHub Pages**, toda a arquitetura opera diretamente no navegador em camadas bem definidas:
+Por ser uma aplicação front-end estática hospedada na **Vercel**, toda a arquitetura opera diretamente no navegador em duas camadas bem definidas:
 
-- **Interface & Estrutura (`index.html` e `styles.css`):** organiza o cabeçalho fixo com barra de busca e pílula de perfil, a sidebar retrátil da biblioteca (`Sua Biblioteca`), os grids principais, os modais interativos e o banner inferior de status de reprodução.
-- **Lógica & Estado (`scripts.js`):** gerencia a instância global de áudio (`new Audio()`), sincroniza os estados visuais dos cards (`is-playing` / `is-paused`), consome a API do iTunes via `fetch` (`async/await`) e persiste perfil, curtidas e playlists na **Web Storage API** (`localStorage`).
+- **Interface & Estrutura (`index.html` e `styles.css`):** responsável pelo cabeçalho fixo com barra de busca e pílula de perfil, sidebar retrátil da biblioteca (`Sua Biblioteca`), grids principais em carrossel, modais interativos (criação de playlists e edição de perfil) e banner inferior de status de reprodução.
+- **Lógica & Estado (`scripts.js`):** responsável por gerenciar a instância global de áudio (`new Audio()`), sincronizar os estados visuais dos cards (`is-playing` / `is-paused`), consumir a **iTunes Search API** via `fetch` (`async/await`) com *debounce* e persistir perfil, músicas curtidas e playlists na **Web Storage API** (`localStorage`).
 
 ---
 
@@ -88,7 +88,7 @@ No canto superior direito, o usuário pode abrir o modal **Personalizar Perfil**
   - Persistência de preferências, favoritos e playlists no navegador via **Web Storage API** (`localStorage`).
 - **HTML5 & CSS3:** Estrutura semântica, Flexbox, CSS Grid, gradientes lineares, modais sobrepostos e *media queries* responsivas.
 - **API do iTunes & Iconify:** Consumo de metadados musicais, capas em alta resolução e ícones vetoriais modernos.
-- **Git & GitHub Pages:** Versionamento de código e publicação contínua da aplicação.
+- **Git, GitHub & Vercel:** Versionamento de código e publicação contínua da aplicação.
 
 ---
 
@@ -136,7 +136,7 @@ Este projeto foi desenvolvido com o auxílio do **Google Gemini Pro**, atuando c
 ```text
 spotify/
 ├── img/             # Capas locais de álbuns e fotos dos artistas
-   └── example.png.  # Exemplo de png dentro da pasta de imagens
+│   └── example.png  # Exemplo de png dentro da pasta de imagens
 ├── .gitignore
 ├── index.html       # Estrutura semântica, barra superior, sidebar e modais
 ├── README.md
